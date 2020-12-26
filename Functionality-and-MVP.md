@@ -19,17 +19,23 @@
 ## User profile (12/28/2020 - 12/30/2020, 1 Day)
   + Profile picture
   + List player's game categories
+  + Player rating (based on rating from other players)
   + Xbox / PS4 / PC
   + Details player's stats and bio
   + Outlines main, secondary, and tertiary characters played
   + Highlight reel presentation
 
-## Bonus: Highlight reel (12/27/2020, 1 Day)
+## Bonus MVPs: 
+
+### Highlight reel (12/27/2020, 1 Day)
   + Max of three highlight reel videos per user
   + Presented in an instagram/carousel format
 
-## Bonus: Player Online Status
+### Recommended Group Finder
+  + Recommends group based on skill level and frequency of play
+
+### Player Online Status
   + If player is online, player's status will show "Online"
 
-## Bonus: Player Search Bar (12/27/2020, 1 Day)
+### Player Search Bar (12/27/2020, 1 Day)
   + Search bar to find specific players
