@@ -9,7 +9,7 @@
   + Each post links to a group page
 
 ## Group Page (12/27/2020, 1 Day)
-  + List out user profiles associated with that group (profile pic, stats, main characters, 1 video from highlight reel)
+  + List out user profiles associated with that group (profile pic, stats, main characters, video from highlight reel)
   + Button that links to user profile page
   + Contains a live group chat feature
 
@@ -23,9 +23,12 @@
   + Outlines main, secondary, and tertiary characters played
   + Highlight reel presentation
 
-## Highlight reel (12/27/2020, 1 Day)
+## Bonus: Highlight reel (12/27/2020, 1 Day)
   + Max of three highlight reel videos per user
   + Presented in an instagram/carousel format
+
+## Bonus: Player Online Status
+  + If player is online, player's status will show "Online"
 
 ## Bonus: Player Search Bar (12/27/2020, 1 Day)
   + Search bar to find specific players
