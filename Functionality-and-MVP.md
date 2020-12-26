@@ -19,6 +19,7 @@
 ## User profile (12/28/2020 - 12/30/2020, 1 Day)
   + Profile picture
   + List player's game categories
+  + Xbox / PS4 / PC
   + Details player's stats and bio
   + Outlines main, secondary, and tertiary characters played
   + Highlight reel presentation
