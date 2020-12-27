@@ -5,6 +5,7 @@
 
 ## Looking for Group Forum (12/27/2020, 1 Day)
   + Lists posts from relevancy or most recently posted
+  + Filter out for different game categories
   + Toggle search buttons (Duos, Trios, Group-sizes, etc)
   + Each post links to a group page, and gets removed when group is filled
 
