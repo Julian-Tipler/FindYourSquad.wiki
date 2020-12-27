@@ -69,7 +69,7 @@ const GroupSchema = new Schema({
 ```
 ## `group-players`
 ```js
-const PostSchema = new Schema({
+const GroupPlayerSchema = new Schema({
   game: { type: Schema.Types.ObjectId, ref: 'game-categories' },
   player: { type: Schema.Types.ObjectId, ref: 'users' },
 }, {
