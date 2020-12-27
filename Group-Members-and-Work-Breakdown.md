@@ -16,3 +16,4 @@
 ## Saturday 1/2/21
 * Search Bar MVP - Justin
 ## Sunday 1/3/21
+* Recommended Group MVP - Justin
