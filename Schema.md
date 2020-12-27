@@ -67,15 +67,11 @@ const GroupSchema = new Schema({
   timestamps: true
 })
 ```
-## `posts`
+## `group-players`
 ```js
 const PostSchema = new Schema({
-  title: { type: String, required: true },
-  : { type: String, required: true },
-  password: { type: String, required: true },
-  platform: { type: String, required: true },
-  communityRating: { type: Float, required: false },
-  generalBio: { type: Text, required: true },
+  game: { type: Schema.Types.ObjectId, ref: 'game-categories' },
+  player: { type: Schema.Types.ObjectId, ref: 'users' },
 }, {
   timestamps: true
 })
