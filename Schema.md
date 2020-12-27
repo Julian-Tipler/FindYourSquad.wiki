@@ -19,7 +19,7 @@ const UserSchema = new Schema({
 }, {
   timestamps: true
 })
-```js
+```
   
 ## `hives`
 | column name          | data type | details                        |
