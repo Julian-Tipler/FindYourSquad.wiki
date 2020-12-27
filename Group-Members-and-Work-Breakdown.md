@@ -9,9 +9,10 @@
 * User Profile MVP - Justin
 
 ## Thursday 12/31/20
-
+* Highlight Reel MVP - Justin
 ## Friday 1/1/21
+* Highlight Reel MVP - Justin
 
 ## Saturday 1/2/21
-
+* Search Bar MVP - Justin
 ## Sunday 1/3/21
