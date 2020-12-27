@@ -13,9 +13,9 @@ const UserSchema = new Schema({
   timestamps: true
 })
 ```
-## `game-categories`
+## `games`
 ```js
-const GameCategorySchema = new Schema({
+const GameSchema = new Schema({
   title: { type: String, required: true },
   description: { type: String, required: true },
   characters: { array: Array, required: true },
@@ -24,31 +24,12 @@ const GameCategorySchema = new Schema({
   timestamps: true
 })
 ```
-## `apex-player-stats`
+## `stats`
 ```js
-const ApexPlayerStatSchema = new Schema({
-  player: { type: Schema.Types.ObjectId, ref: 'users' },
-  intensity: { type: String, required: true },
-  level: { type: Integer, required: true },
-  wins: { type: Integer, required: true },
-  loss: { type: Integer, required: true },
-  winLossRatio: { type: Float, required: true },
-  killDeathRatio: { type: Float, required: true },
-  main: { type: String, required: true },
-  secondary: { type: String, required: true },
-}, {
-  timestamps: true
-})
-```
-## `amongUs-player-stats`
-```js
-const AmongUsPlayerStatSchema = new Schema({
-  player: { type: Schema.Types.ObjectId, ref: 'users' },
-  intensity: { type: String, required: true },
-  level: { type: Integer, required: true },
-  wins: { type: Integer, required: true },
-  loss: { type: Integer, required: true },
-  winLossRatio: { type: Float, required: true },
+const StatSchema = new Schema({
+  user_id: { type: Schema.Types.objectId, ref: users, required: true },
+  game: { type: Schema.Types.objectId, ref: games, required: true },
+  stats: { type: Object, required: true }
 }, {
   timestamps: true
 })
@@ -56,22 +37,18 @@ const AmongUsPlayerStatSchema = new Schema({
 ## `groups`
 ```js
 const GroupSchema = new Schema({
-  gameCategory: { type: String, required: true },
-  title: { type: String, required: true },
-  : { type: String, required: true },
-  password: { type: String, required: true },
-  platform: { type: String, required: true },
-  communityRating: { type: Float, required: false },
+  name: { type: String, required: true },
+  game: { type: Schema.Types.objectId, ref: games, required: true },
   generalBio: { type: Text, required: true },
 }, {
   timestamps: true
 })
 ```
-## `group-players`
+## `group-users`
 ```js
 const GroupPlayerSchema = new Schema({
-  game: { type: Schema.Types.ObjectId, ref: 'game-categories' },
-  player: { type: Schema.Types.ObjectId, ref: 'users' },
+  group: { type: Schema.Types.ObjectId, ref: 'groups' },
+  user: { type: Schema.Types.ObjectId, ref: 'users' },
 }, {
   timestamps: true
 })
