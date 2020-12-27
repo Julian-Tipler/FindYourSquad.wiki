@@ -3,9 +3,10 @@
 * Games table, Stats table, Users table, seeding - **Niko and Justin**
 * Frontend Skeleton- **Julian**
 ## Tuesday 12/29/20
-* 
+* User Profile MVP - Justin
 * 
 ## Wednesday 12/30/20
+* User Profile MVP - Justin
 
 ## Thursday 12/31/20
 
