@@ -24,4 +24,4 @@
 * React Redux website overhaul - Matt
 
 ## Sunday 1/3/21
-* Recommended Group MVP - Justin / Matt
+* Recommended Group MVP - Justin and Matt
