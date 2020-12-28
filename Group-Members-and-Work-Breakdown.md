@@ -4,8 +4,10 @@
 * Frontend Skeleton- **Julian**
 
 ## Tuesday 12/29/20
-* User Profile MVP - Justin
-* Live chat MVP skeleton - Matt
+* State development/discussion -**all**
+* User Profile MVP - **Justin**
+* Live chat MVP skeleton - **Matt**
+* Group forum MVP - **Julian**
 
 ## Wednesday 12/30/20
 * User Profile MVP - Justin
