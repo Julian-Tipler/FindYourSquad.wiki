@@ -4,18 +4,20 @@
 * Frontend Skeleton- **Julian**
 
 ## Tuesday 12/29/20
-* State development/discussion -**all**
+* State development -**all**
 * User Profile MVP - **Justin**
 * Live chat MVP skeleton - **Matt**
-* Group forum MVP - **Julian**
+* User/Group forum MVP - **Julian Niko**
 
 ## Wednesday 12/30/20
-* User Profile MVP - Justin
-* Live chat MVP skeleton - Matt
+* User Profile MVP - **Justin**
+* finalize Live chat MVP - **Matt**
+* User/Group forum MVP - **Julian Niko**
 
 ## Thursday 12/31/20
 * Highlight Reel MVP - Justin
 * Group Page Design - Matt
+* 
 
 ## Friday 1/1/21
 * Highlight Reel MVP - Justin
