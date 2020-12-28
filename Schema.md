@@ -44,15 +44,6 @@ const GroupSchema = new Schema({
   timestamps: true
 })
 ```
-## `group-users`
-```js
-const GroupPlayerSchema = new Schema({
-  group: { type: Schema.Types.ObjectId, ref: 'groups' },
-  user: { type: Schema.Types.ObjectId, ref: 'users' },
-}, {
-  timestamps: true
-})
-```
 ## `messages`
 ```js
 const MessageSchema = new Schema({
