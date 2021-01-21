@@ -4,8 +4,8 @@ Welcome to the FindYourSquad wiki!
 
 [FindYourSquad Live](https://findyoursquad.herokuapp.com/#/)
 
-+ [MVP Outline](mvp-outline)
++ [Background and Overview](background-and-overview)
++ [Functionality and MVP](functionality-and-mvp)
++ [Group Members and Work Breakdown](group-members-and-work-breakdown)
 + [Schema](schema)
-+ [Sample State](sample-state)
-+ [Frontend Routes and Components](frontend-routes)
-+ [Backend Routes](backend-routes)
++ [Technologies and Technical Challenges](technologies-and-technical-challenges)
